@@ -9,7 +9,7 @@ Checkout the Custom Vision Video:
 
 [![Custom Vision Video](https://img.youtube.com/vi/Kg4nKWDo6OQ/0.jpg)](http://www.youtube.com/watch?v=Kg4nKWDo6OQ)
 
-## **Exercise 1 - Prerequisites**
+#**Exercise 1 - Prerequisites**
 
 Before we continue, we need to make sure we have everything ready.
 
