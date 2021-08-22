@@ -1,4 +1,3 @@
-Welcome to the UM-hackathon Sample Azure Platform Run!
 
 # **Classify Seedlings with Azure Custom Vision**
 Rob's Robot Farm (RRF) has just handed over access to a sample of one of their existing datasets - images of seedlings for a variety of crops and weeds. Your challenge is to train a seedling image classifier using Custom Vision.
