@@ -3,21 +3,22 @@ Welcome to the UM-hackathon Sample Azure Platform Run!
 # **Classify Seedlings with Azure Custom Vision**
 
 Rob's Robot Farm (RRF) has just handed over access to a sample of one of their existing datasets - images of seedlings for a variety of crops and weeds. Your challenge is to train a seedling image classifier using Custom Vision.
+
 The seedling classifier has a huge value to RRF. By being able to automatically determine the species of a seedling, RRF will be able to track the progress of each crop. Additionally, identifying weeds will allow the robots to apply highly targeted herbicide which decreases intensive manual labor costs, catches more weeds earlier in their development and reduces strain on the environment. This makes the accuracy of the model important, as misidentifying plants might result in them being removed when they shouldn't.
 
 
 [![Custom Vision Video](https://www.youtube.com/watch?v=Kg4nKWDo6OQ)]
 
-# **Exercise 1 - Prerequisites**
+## Exercise 1 - Prerequisites
 
 Before we continue, we need to make sure we have everything ready.
 
 **Tasks**
 
-1. Make sure you have access to the Azure portal 
+1. Make sure you have access to the Azure portal. 
 2. Download dataset on local system. Download the seedlings dataset and scripts. After you've unzipped this, there should be four folders of data, and 
    two Python scripts. For this exercise, we only care about the first folder.
-3. Create resourcegroup
+3. Create resourcegroup.
 4. Create a Custom Vision resource in the Azure portal and set up your classification project from customvision.ai. Create Azure Custom Vision Service
 
 ### Helpful resources
@@ -27,7 +28,7 @@ Before we continue, we need to make sure we have everything ready.
 * https://docs.microsoft.com/en-us/samples/browse/?products=azure&term=vision&terms=%22Custom%20Vision%22
 * Rock-paper-scissors - Code Samples | Microsoft Docs
 
-# Exercise 2 - Quick Train
+## Exercise 2 - Quick Train
   We'll start with a small sample of data and train our first model in Custom Vision. Custom Vision makes it very easy to take a no code approach to 
   create a computer vision model simply from annotated data.
 
@@ -45,7 +46,7 @@ Before we continue, we need to make sure we have everything ready.
   https://www.youtube.com/watch?v=rP6VcSL2KxY
 
 
-# Exercise 3 - Publish Your Model
+## Exercise 3 - Publish Your Model
 
 Now that you've trained a model, we'll use it for inference by publishing it as a secured API endpoint. After we've published it, we'll test it first by manually uploading new data to simulate a worker taking pictures of new seedlings in the field, and demonstrate the ability to easily add new images into the training set.
 
@@ -60,7 +61,7 @@ Link: Result of train image dataset, publishing and testing
 
 * Quickstart: Build a classifier with the Custom Vision website - Azure Cognitive Services | Microsoft Docs
 
-# Recap
+## Recap
 Throughout this challenge, we've used Custom Vision to help solve a key business problem for Rob's Robot Farm - identifying weed and crop seedlings. We've used both the simple web UI and easy to integrate API to train a good image classification model in a short amount of time.
 
 ### A few more Custom Vision links:
