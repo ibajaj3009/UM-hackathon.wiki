@@ -16,7 +16,7 @@ Before we continue, we need to make sure we have everything ready.
 **Tasks**
 1. Make sure you have access to the [Azure portal](https://portal.azure.com). 
 2. Download dataset on local system. [Download the seedlings dataset and scripts](https://azuresprintcommon.blob.core.windows.net/datasets/aiinag/seedlings.zip?sp=rl&st=2021-04-12T03:56:58Z&se=2025-04-13T03:56:00Z&sv=2020-02-10&sr=b&sig=OU%2B%2B3R2WVLu14RtCIE3xYVauQUFL4bhHBHUdrV7CYkw%3D). After you've unzipped this, there should be four folders of data, and 
-   two Python scripts. For this exercise, we only care about the first folder.
+   two Python scripts. For this exercise, we only care about the first folder and take 100 images for each seedling while executing.
 3. [Create resourcegroup](https://1drv.ms/v/s!AkBXvCj0O1xgcq81r_TytKqxwgM).
 4. [Create a Custom Vision resource](https://docs.microsoft.com/en-us/azure/cognitive-services/custom-vision-service/getting-started-build-a-classifier) in the Azure portal and set up your classification project from [customvision.ai](https://www.customvision.ai/). 
     [Create Azure Custom Vision Service](https://1drv.ms/v/s!AkBXvCj0O1xgdCO1bGm3kKIZE_4).
