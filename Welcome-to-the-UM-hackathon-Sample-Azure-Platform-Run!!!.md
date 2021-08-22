@@ -53,7 +53,8 @@ Now that you've trained a model, we'll use it for inference by publishing it as 
 * Publish this model iteration. By publishing a Custom Vision model, you'll be able to easily send test images from any language or application and get predictions back. Take note of the prediction endpoint URL and prediction key for later.
 * Use the quick test functionality to test the images in the sample folder. Are there any common misclassifications or attributes of an image that change how it is classified?
 * Tag the predicted images as the correct class (Scentless Mayweed). You should see them appear in the set of training images.
-Link: [Result of train image dataset, publishing and testing.](https://1drv.ms/v/s!AkBXvCj0O1xgd-FiByq-_FQRNHs)
+
+  Link: [Result of train image dataset, publishing and testing.](https://1drv.ms/v/s!AkBXvCj0O1xgd-FiByq-_FQRNHs)
 
 ### Helpful resources
 * [Quickstart: Build a classifier with the Custom Vision website - Azure Cognitive Services | Microsoft Docs](https://docs.microsoft.com/en-us/azure/cognitive-services/custom-vision-service/getting-started-build-a-classifier#evaluate-the-classifier)
