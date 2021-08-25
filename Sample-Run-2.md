@@ -21,7 +21,7 @@ This course requires an active Azure subscription and an Azure Machine Learning 
 
 ## Azure Machine Learning Studio
 When it's time to migrate over to Azure Machine Learning Studio, you will need to upload a few things to a Notebook folder in the studio:
-- The [scripts from the forecast](forecast/) folder.
+- The [scripts from the forecast](https://github.com/ibajaj3009/c9-dev-intro-data-science/tree/main/regression-with-bikes/forecast) folder.
 - The [dataset bike-no-horizon.csv](bike-no-horizon.csv).
 
 If you want the completed code for this course to run in Azure Machine Learning Studio you can find it in the [Bike Share in Azure Machine Learning notebook](bike-share-aml.ipynb) in this repo.
