@@ -16,7 +16,6 @@ If you want to run everything in your Azure Machine Learning environment in the 
 ### Azure Machine Learning
 This course requires an active Azure subscription and an Azure Machine Learning resource at Enterprise level. Here are some high level steps with references for more information on how to get started:
 1. [Create an Azure Account](https://docs.microsoft.com/en-us/learn/modules/create-an-azure-account/): This Microsoft Learn module will walk you through creation and Azure account using the free subscription. 
-  - If you are a student, you might also qualify for the [Azure for Students offer](https://azure.microsoft.com/en-us/free/students/).
 2. [Create an Azure Machine Learning resource](https://www.youtube.com/watch?v=c1MIP4zbdto&list=PLlrxD0HtieHjDop2DtiCmwTTcrlwKAVHE&index=8&t=0s): This is a video from the course that walks you through creating an Enterprise Azure Machine Learning resource.
   - For more information on Azure Machine Learning, you can find additional resources on the [Azure Machine Learning developer resource page](http://aka.ms/AzureMLGettingStarted)
 
