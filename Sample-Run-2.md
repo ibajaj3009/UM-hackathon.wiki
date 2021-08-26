@@ -3,10 +3,10 @@ Before starting sample run, lets explore about Azure Machine Learning Service:
 
 # Using Regression Algorithms to Predict Bike Share Rentals
 
-This video contains the Azure Machine Learning Step by Step detail for the [Developer's Intro to Data Science course](https://www.youtube.com/playlist?list=PLlrxD0HtieHjDop2DtiCmwTTcrlwKAVHE). 
+The [Developer's Intro to Data Science course](https://www.youtube.com/playlist?list=PLlrxD0HtieHjDop2DtiCmwTTcrlwKAVHE) contains the Azure Machine Learning Step by Step detail.
 
 ## Setup
-In this course we walk you through Azure Machine Learning Azure Machine Learning Studio. 
+In this course, we walk you through Azure Machine Learning Studio. 
 
 Below you will find high level instructions for setting up your local and cloud environments, with links to the videos that walk you through them. 
 
