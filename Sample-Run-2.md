@@ -24,7 +24,7 @@ When it's time to migrate over to Azure Machine Learning Studio, you will need t
 - The [scripts from the forecast](https://github.com/ibajaj3009/c9-dev-intro-data-science/tree/main/regression-with-bikes/forecast) folder.
 - The [dataset bike-no-horizon.csv](https://github.com/ibajaj3009/c9-dev-intro-data-science/blob/main/regression-with-bikes/bike-no-horizon.csv).
 
-If you want the completed code for this course to run in Azure Machine Learning Studio you can find it in the [Bike Share in Azure Machine Learning notebook](bike-share-aml.ipynb) in this repo.
+If you want the completed code for this course to run in Azure Machine Learning Studio you can find it in the [Bike Share in Azure Machine Learning notebook](https://github.com/microsoft/c9-dev-intro-data-science/blob/main/regression-with-bikes/bike-share-aml.ipynb) in this repo.
 
 ### Useful Resources
 
